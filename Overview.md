@@ -4,5 +4,5 @@ All HMC APIs use OpenId authentication. Before making any requests to our APIs, 
 
 Consult the following sections for further information:
 * OpenId Server Access
-* Operation Times API
-* SMS API
+* [OperationTimes API](https://github.com/HostMyCalls/APIAccessCodeSamples/wiki/OperationTimes-API)
+* [SMS API](https://github.com/HostMyCalls/APIAccessCodeSamples/wiki/SMS-API)
