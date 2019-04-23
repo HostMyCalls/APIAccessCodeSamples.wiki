@@ -17,7 +17,7 @@ Then, to access our OpenId Server
                                 `'Test',`     
                                 `'Test');`
 `$oidc->providerConfigParam(array('token_endpoint'=>'https://hmcopenidserver.azurewebsites.net/connect/token'));`
-`$oidc->addScope('OperationTimes');`     // name of api -> change it according to the API accessed
+`$oidc->addScope('OperationTimes');    // name of api -> change it according to the API accessed` 
 
 `// this assumes success (to validate check if the access_token property is there and a valid JWT) :`
 `$clientCredentialsToken = $oidc->requestClientCredentialsToken()->access_token;`
