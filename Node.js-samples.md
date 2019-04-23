@@ -9,9 +9,9 @@ Create your client
 
   "client": {`
 
-    "id": "test",`
+    "id": "test",
 
-    "secret": "test"`
+    "secret": "test"
 
   `},`
   `auth: {`
