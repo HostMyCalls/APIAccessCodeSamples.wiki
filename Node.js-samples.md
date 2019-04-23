@@ -7,15 +7,15 @@ Create your client
 `// Set the configuration settings`
 `const credentials = {`
 
-  `client: {`
+  "client": {`
 
-    `id: '<client-id>',`
+    "id": "test",`
 
-    `secret: '<client-secret>'`
+    "secret": "test"`
 
   `},`
   `auth: {`
-    `tokenHost: 'https://api.oauth.com'`
+    `tokenHost: 'https://hmcopenidserver.azurewebsites.net'`
   `}`
 `};`
 
