@@ -1,4 +1,6 @@
-This API resides at: ##OPERATION_TIMES_URL##	
+Note: this API is not in use.
+
+This API resides at: [https://hmcoperationtimesapi.azurewebsites.net/ServerConfiguration](https://hmcoperationtimesapi.azurewebsites.net/ServerConfiguration)	
 
 Methods: **Get,Post**.
 
