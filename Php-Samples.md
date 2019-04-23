@@ -4,8 +4,11 @@ This tutorial assumes you already have:
 * JSON extension
 
 Install library using composer
+
 `composer require jumbojett/openid-connect-php`
+
 Include composer autoloader
+
 `require __DIR__ . '/vendor/autoload.php';`
 
 
