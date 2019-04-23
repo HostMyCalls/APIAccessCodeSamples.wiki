@@ -16,6 +16,7 @@ Then, to access our OpenId Server
 `$oidc = new OpenIDConnectClient('https://hmcopenidserver.azurewebsites.net',`
                                 `'Test',`     
                                 `'Test');`
+
 `$oidc->providerConfigParam(array('token_endpoint'=>'https://hmcopenidserver.azurewebsites.net/connect/token'));`
 `$oidc->addScope('OperationTimes');    // name of api -> change it according to the API accessed` 
 
