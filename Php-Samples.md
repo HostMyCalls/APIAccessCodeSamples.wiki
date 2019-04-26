@@ -12,7 +12,7 @@ Include composer autoloader
 `require __DIR__ . '/vendor/autoload.php';`
 
 
-Then, to access our OpenId Server
+# Accessing OpenId Server
 
 `use Jumbojett\OpenIDConnectClient;`
 
@@ -28,3 +28,42 @@ Then, to access our OpenId Server
 
 
 More info at : [https://github.com/jumbojett/OpenID-Connect-PHP](https://github.com/jumbojett/OpenID-Connect-PHP)
+
+
+# Accessing ServerConfiguration API
+
+`//API Url`
+`$url = 'https://hmcoperationtimesapi.azurewebsites.net/ServerConfiguration';`
+`$authorization = "Authorization: Bearer ";`
+`$authorization .= $clientCredentialsToken;`
+
+`//Initiate cURL.`
+`$ch = curl_init($url);`
+
+`//The JSON data.`
+
+`$fields = array(`
+    `'email' => 'test@example.com',`
+    `'grouphunt1' => '222'         // see the api page for further fields information`
+`);`
+
+`$jsonData = array(`
+    `'DataName' => 'ext',`
+    `'DataValue' => '111',`
+    `'Fields' => $fields`
+`);`
+
+`//Encode the array into JSON.`
+`$jsonDataEncoded = json_encode($jsonData);`
+
+`//Tell cURL that we want to send a POST request.`
+`curl_setopt($ch, CURLOPT_POST, 1);`
+
+`//Attach our encoded JSON string to the POST fields.`
+`curl_setopt($ch, CURLOPT_POSTFIELDS, $jsonDataEncoded);`
+
+`//Set the content type to application/json`
+`curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json',$authorization)); `
+
+`//Execute the request`
+`$result = curl_exec($ch);`
