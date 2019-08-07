@@ -1,12 +1,11 @@
 SMS API
 
-This API lets you send receive SMS and MMS messages, and resides at: ##SMS_API_URL##	
-Methods: Get,Post.
+This API lets you send receive SMS and MMS messages, and resides at: sms.hostmycalls.com	
 
-Post accepts 4 parameters: Number, Extension, BeginDate, EndDate. Number should be a 10 digit number, Extension should be a number, EndDate should be a date after the BeginDate.
+**Methods**: Get,Post.
+**GET**
+Gets messages sent or received by the requesting client. If a datetime type parameter is supplied, only messages inserted after that date will be returned, otherwise messages since the clients last invocation of this method will be returned
+**POST**
+Sends a message to a destination number from a number supplied, if the sender number is one of the client's numbers. (/from/to/message)
 
-This method returns an APIResult object with 2 fields:
-Success: boolean field that specifies if the operation is successful
-Errors: If success is false, this field will contain a string of all the errors encountered (Number is not 10 digits, EndDate < BeginDate, etc)
 
-Get returns the data you previously inserted.
