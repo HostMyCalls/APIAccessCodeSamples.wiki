@@ -14,4 +14,4 @@ phoneId: ""
 var webPhone = new HMCWebPhone(options);
 webPhone.Load();
 ```
-Navigate to the code section (Webphone/Samples/test.html) for a very simple test page
+Navigate to the code section (test.html) for a very simple test page
